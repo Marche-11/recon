@@ -1,0 +1,19 @@
+[
+  {
+    "programa": "Example Program",
+    "handle": "example",
+    "activo": true,
+    "hosts": [
+      "example.com",
+      "*.example.com"
+    ],
+    "notas": "Copy this file to scope.json and fill it from the program's own policy page. A host that is not listed here is refused before any request is sent."
+  },
+  {
+    "programa": "Out Of Scope Example",
+    "handle": "paused-program",
+    "activo": false,
+    "hosts": ["paused.example.net"],
+    "notas": "activo:false means the gate refuses this host even though it is listed."
+  }
+]

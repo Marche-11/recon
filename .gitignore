@@ -1,0 +1,11 @@
+# Scope file: lists the programs you are authorised against. Never commit it.
+scope.json
+scope.json.bak
+
+# Tool output: may contain host names from a private engagement.
+salida/
+output/
+
+__pycache__/
+*.pyc
+*.bak
